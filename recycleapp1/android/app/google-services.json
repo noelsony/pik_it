@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038740092082",
+    "project_id": "pikit-e8e5e",
+    "storage_bucket": "pikit-e8e5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038740092082:android:5af199c26094d2328e45ab",
+        "android_client_info": {
+          "package_name": "com.piklt.recycleapp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgIltfsP70BfdRGrN3EIK9LcnOoSowAco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
